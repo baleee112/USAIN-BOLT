@@ -1,0 +1,22 @@
+{
+  "name": "usain-bolt-biography",
+  "version": "1.0.0",
+  "description": "Single Page Application για τη βιογραφία του Usain Bolt",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "keywords": ["usain-bolt", "biography", "spa", "athletics"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
